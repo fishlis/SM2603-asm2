@@ -14,11 +14,11 @@
 [ext_resource type="Texture2D" uid="uid://d3mp7ajbfokeb" path="res://assets/Cozy-UI-Kit-NS-Studio/Cozy-UI-Kit/PNG-2x/icons/arrow_left.png" id="12_ej4tf"]
 [ext_resource type="FontFile" uid="uid://clbkw668trarn" path="res://assets/Font/HachiMaruPop-Regular.ttf" id="12_wr8iv"]
 
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_r3h1l"]
-
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_sc85n"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_fxvt1"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_r3h1l"]
 
 [node name="Tutorial" type="Control" unique_id=654043316]
 layout_mode = 3
@@ -57,16 +57,6 @@ patch_margin_left = 50
 patch_margin_top = 50
 patch_margin_right = 50
 patch_margin_bottom = 61
-
-[node name="CloseButton" type="Button" parent="Container" unique_id=1516366158]
-layout_mode = 0
-offset_left = 730.0
-offset_top = -12.0
-offset_right = 826.0
-offset_bottom = 84.0
-scale = Vector2(0.5, 0.5)
-theme_override_styles/normal = SubResource("StyleBoxEmpty_r3h1l")
-icon = ExtResource("3_tbcdj")
 
 [node name="Page1" type="Panel" parent="Container" unique_id=43684103]
 layout_mode = 1
@@ -278,44 +268,6 @@ offset_bottom = 230.5224
 theme_override_fonts/font = ExtResource("9_nlqja")
 text = "Clear"
 
-[node name="NextPage" type="Button" parent="Container" unique_id=463887651]
-layout_mode = 0
-offset_left = 813.0
-offset_top = 183.0
-offset_right = 941.0
-offset_bottom = 311.0
-scale = Vector2(0.5, 0.5)
-theme_override_styles/normal = SubResource("StyleBoxEmpty_fxvt1")
-icon = ExtResource("10_ej4tf")
-
-[node name="TextureRect" type="TextureRect" parent="Container/NextPage" unique_id=1707357629]
-layout_mode = 0
-offset_left = 24.0
-offset_top = 26.0
-offset_right = 100.0
-offset_bottom = 102.0
-texture = ExtResource("11_0hilk")
-expand_mode = 1
-
-[node name="PrevPage" type="Button" parent="Container" unique_id=781337664]
-layout_mode = 0
-offset_left = -138.0
-offset_top = 183.0
-offset_right = -10.0
-offset_bottom = 311.0
-scale = Vector2(0.5, 0.5)
-theme_override_styles/normal = SubResource("StyleBoxEmpty_fxvt1")
-icon = ExtResource("10_ej4tf")
-
-[node name="TextureRect" type="TextureRect" parent="Container/PrevPage" unique_id=1946669097]
-layout_mode = 0
-offset_left = 24.0
-offset_top = 26.0
-offset_right = 100.0
-offset_bottom = 102.0
-texture = ExtResource("12_ej4tf")
-expand_mode = 1
-
 [node name="Page2" type="Panel" parent="Container" unique_id=1385104747]
 visible = false
 layout_mode = 1
@@ -408,6 +360,54 @@ X = Chocolate
 "
 autowrap_mode = 2
 
-[connection signal="pressed" from="Container/CloseButton" to="." method="_on_close_button_pressed"]
+[node name="NextPage" type="Button" parent="Container" unique_id=463887651]
+layout_mode = 0
+offset_left = 813.0
+offset_top = 183.0
+offset_right = 941.0
+offset_bottom = 311.0
+scale = Vector2(0.5, 0.5)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_fxvt1")
+icon = ExtResource("10_ej4tf")
+
+[node name="TextureRect" type="TextureRect" parent="Container/NextPage" unique_id=1707357629]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 26.0
+offset_right = 100.0
+offset_bottom = 102.0
+texture = ExtResource("11_0hilk")
+expand_mode = 1
+
+[node name="PrevPage" type="Button" parent="Container" unique_id=781337664]
+layout_mode = 0
+offset_left = -138.0
+offset_top = 183.0
+offset_right = -10.0
+offset_bottom = 311.0
+scale = Vector2(0.5, 0.5)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_fxvt1")
+icon = ExtResource("10_ej4tf")
+
+[node name="TextureRect" type="TextureRect" parent="Container/PrevPage" unique_id=1946669097]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 26.0
+offset_right = 100.0
+offset_bottom = 102.0
+texture = ExtResource("12_ej4tf")
+expand_mode = 1
+
+[node name="CloseButton" type="Button" parent="Container" unique_id=1516366158]
+layout_mode = 0
+offset_left = 730.0
+offset_top = -12.0
+offset_right = 826.0
+offset_bottom = 84.0
+scale = Vector2(0.5, 0.5)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_r3h1l")
+icon = ExtResource("3_tbcdj")
+
 [connection signal="pressed" from="Container/NextPage" to="." method="_on_next_page_pressed"]
 [connection signal="pressed" from="Container/PrevPage" to="." method="_on_prev_page_pressed"]
+[connection signal="pressed" from="Container/CloseButton" to="." method="_on_close_button_pressed"]
