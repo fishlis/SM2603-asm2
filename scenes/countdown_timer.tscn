@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b5f0jfx2l641b"]
 
-[ext_resource type="Script" uid="uid://xvy7f6c38pte" path="res://countdown_timer.gd" id="1_r0a3g"]
+[ext_resource type="Script" uid="uid://xvy7f6c38pte" path="res://script/countdown_timer.gd" id="1_r0a3g"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_timer_bg"]
 bg_color = Color(0.078431375, 0.07058824, 0.0627451, 0.85)

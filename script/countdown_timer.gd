@@ -38,8 +38,10 @@ func _ready() -> void:
 	timer.one_shot = false
 	timer.timeout.connect(_on_timer_timeout)
 	$GameOverLayer/GameOverPanel/VBox/RestartButton.pressed.connect(_on_restart_pressed)
+	hide_game_over()
+	
+func start_countdown() -> void:
 	reset()
-
 
 ## Restarts the countdown from the full duration.
 func reset() -> void:

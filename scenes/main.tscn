@@ -6,8 +6,9 @@
 [ext_resource type="PackedScene" uid="uid://1anc16fj70pe" path="res://scenes/zombie.tscn" id="2_tefeu"]
 [ext_resource type="PackedScene" uid="uid://ddoh5m332l57h" path="res://scenes/Inventory.tscn" id="3_lquwl"]
 [ext_resource type="Texture2D" uid="uid://cp4gqj6ujval7" path="res://assets/Basic_bar_2048.png" id="3_tefeu"]
-[ext_resource type="PackedScene" uid="uid://xe20suxtoovv" path="res://trashbin.tscn" id="8_trashbin"]
-[ext_resource type="PackedScene" uid="uid://b5f0jfx2l641b" path="res://countdown_timer.tscn" id="9_timer"]
+[ext_resource type="PackedScene" uid="uid://xe20suxtoovv" path="res://scenes/trashbin.tscn" id="8_trashbin"]
+[ext_resource type="PackedScene" uid="uid://b6m0at88jioe4" path="res://scenes/start_menu.tscn" id="9_85g3d"]
+[ext_resource type="PackedScene" uid="uid://b5f0jfx2l641b" path="res://scenes/countdown_timer.tscn" id="9_timer"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_r3h1l"]
 size = Vector2(2064.892, 263.4975)
@@ -30,11 +31,10 @@ expand_mode = 1
 
 [node name="ZombieSpawnPoint" type="Marker2D" parent="." unique_id=57618132]
 visibility_layer = 2
-position = Vector2(388, 279)
+position = Vector2(388, 292)
 
 [node name="ZombieTimer" type="Timer" parent="." unique_id=1176301762]
 wait_time = 5.0
-autostart = true
 
 [node name="BarOverlay" type="StaticBody2D" parent="." unique_id=1784212814]
 visibility_layer = 2
@@ -58,6 +58,7 @@ offset_left = 637.0
 offset_top = 356.0
 offset_right = 1150.4329
 offset_bottom = 791.8208
+record_code = "I"
 
 [node name="TrashCan" parent="." unique_id=1896474509 instance=ExtResource("8_trashbin")]
 z_index = 3
@@ -70,5 +71,8 @@ offset_bottom = 721.5
 
 [node name="CountdownTimer" parent="." unique_id=168902207 instance=ExtResource("9_timer")]
 
+[node name="StartMenu" parent="." unique_id=1015006963 instance=ExtResource("9_85g3d")]
+
 [connection signal="timeout" from="ZombieTimer" to="." method="_on_zombie_timer_timeout"]
 [connection signal="ingredient_added" from="DrawingPad" to="." method="_on_drawing_pad_ingredient_added"]
+[connection signal="start_pressed" from="StartMenu" to="." method="_on_start_menu_start_pressed"]

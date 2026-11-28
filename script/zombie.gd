@@ -46,7 +46,6 @@ func check_cup(items: Array, cup_type: String = "cup") -> bool:
 	if required_cup_type == "":
 		if order_id.ends_with("_togo"):
 			required_cup_type = "togo"
-			
 		else:
 			required_cup_type = "cup"
 			
@@ -54,6 +53,31 @@ func check_cup(items: Array, cup_type: String = "cup") -> bool:
 		print("wrong cup type! got:", cup_type, "expected: ", required_cup_type)
 		return false
 	
+	var has_less_ice = "Less Ice" in items
+	var has_more_ice = "More Ice" in items
+
+	var provided_ice := "none"
+
+	if has_less_ice and has_more_ice:
+		print("Cannot have both ice types!")
+		return false
+
+	if has_less_ice:
+		provided_ice = "Less Ice"
+	elif has_more_ice:
+		provided_ice = "More Ice"
+
+	if provided_ice != order_overlay.current_order_ice:
+		print(
+			"wrong ice! got:",
+			provided_ice,
+			" expected:",
+			order_overlay.current_order_ice
+		)
+		return false
+	print("Has less:", has_less_ice)
+	print("Has more:", has_more_ice)
+	print("Provided ice:", provided_ice)
 	var has_coffee = "Coffee" in items
 	var has_milk = "Milk" in items or "Oat Milk" in items
 	var has_water = "Water" in items
@@ -61,6 +85,7 @@ func check_cup(items: Array, cup_type: String = "cup") -> bool:
 	var has_caramel = "Caramel Syrup" in items
 	var has_vanilla = "Vanilla Syrup" in items
 	var has_hazelnut = "Hazelnut Syrup" in items
+
 	
 	var is_ok = false
 	if "mocha" in order_id:

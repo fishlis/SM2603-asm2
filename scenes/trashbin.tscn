@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://xe20suxtoovv"]
 
 [ext_resource type="Texture2D" uid="uid://by7ai7yaxyc6" path="res://assets/trash_can.png" id="1_00xxq"]
-[ext_resource type="Script" uid="uid://c04b45040t18l" path="res://trash_can.gd" id="2_trash"]
+[ext_resource type="Script" uid="uid://c04b45040t18l" path="res://script/trash_can.gd" id="2_trash"]
 
 [node name="trashbin" type="Control" unique_id=1702930833]
 custom_minimum_size = Vector2(285, 285)

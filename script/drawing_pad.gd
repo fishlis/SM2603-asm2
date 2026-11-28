@@ -10,8 +10,9 @@ const ITEM_DATA = {
 	"K": {"category": "syrup",  "name": "Caramel Syrup", "color": Color("ffa500"), "icon": preload("res://assets/coffee_icons/orders/caramel_latte_cup.png")},
 	"H": {"category": "syrup",  "name": "Hazelnut Syrup","color": Color("c19a6b"), "icon": preload("res://assets/coffee_icons/orders/hazelnut_latte_cup.png")},
 	"X": {"category": "syrup",  "name": "Chocolate",     "color": Color("6f4e37"), "icon": preload("res://assets/coffee_icons/orders/mocha_cup.png")},
-	"I": {"category": "ice",    "name": "Ice",   "color": Color("bfefff"), "icon": preload("res://assets/coffee_icons/less_ice.png")},
-	"OM":{"category": "ice",	"name": "Oat Milk",	"color": Color("e6ccb2"),"icon": preload("res://assets/coffee_icons/orders/oatmilk_latte_cup.png")}
+	"i": {"category": "ice",    "name": "Less Ice",   "color": Color("bfefff"), "icon": preload("res://assets/coffee_icons/less_ice.png")},
+	"I": {"category": "ice",    "name": "More Ice",   "color": Color("bfefff"), "icon": preload("res://assets/coffee_icons/more_ice.png")},
+	"OM":{"category": "water",	"name": "Oat Milk",	"color": Color("e6ccb2"),"icon": preload("res://assets/coffee_icons/orders/oatmilk_latte_cup.png")}
 }
 
 @export var component_scene: PackedScene
@@ -69,7 +70,7 @@ func _on_submit_pressed() -> void:
 
  #record the sample of the alphabet
 	if record_mode:
-		var code: String = record_code.strip_edges().to_upper()
+		var code: String = record_code.strip_edges()
 		if code in ITEM_DATA:
 			if not templates.has(code):
 				templates[code] = []

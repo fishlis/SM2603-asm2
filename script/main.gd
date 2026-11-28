@@ -9,6 +9,7 @@ extends Node2D
 @export var stop_y_offset: float = 160
 
 var score: int = 0
+
 ## True once the round is over. While this is set the game is paused.
 var _game_over: bool = false
 
@@ -23,13 +24,8 @@ var _bubble_base_y: float = -120
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	_on_zombie_timer_timeout()
-
-	# The countdown timer ends the round when it runs out.
-	var countdown: Node = get_node_or_null("CountdownTimer")
-	if countdown != null:
-		countdown.game_over.connect(_on_game_over)
-		countdown.restart_requested.connect(_on_restart_requested)
+	$StartMenu.visible = true
+	
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
@@ -163,3 +159,17 @@ func _on_game_over() -> void:
 func _on_restart_requested() -> void:
 	get_tree().paused = false
 	get_tree().reload_current_scene()
+
+
+func _on_start_menu_start_pressed() -> void:
+	print("START PRESSED")
+
+	$StartMenu.hide()
+	$ZombieTimer.start()
+	$CountdownTimer.start_countdown()	
+	_on_zombie_timer_timeout()
+	# The countdown timer ends the round when it runs out.
+	var countdown: Node = get_node_or_null("CountdownTimer")
+	if countdown != null:
+		countdown.game_over.connect(_on_game_over)
+		countdown.restart_requested.connect(_on_restart_requested)

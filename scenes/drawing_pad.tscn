@@ -8,7 +8,6 @@
 [ext_resource type="Texture2D" uid="uid://7ikn5rv2wfx4" path="res://assets/coffee_icons/coffee_togo.png" id="5_aprco"]
 [ext_resource type="PackedScene" path="res://scenes/animated_ingredient_text.tscn" id="6_anim"]
 
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_o6xl0"]
 
 [node name="DrawingPad" type="Control" unique_id=1888209856]
 custom_minimum_size = Vector2(400, 400)
@@ -37,7 +36,7 @@ offset_bottom = 23.026794
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_styles/panel = SubResource("StyleBoxEmpty_o6xl0")
+theme_override_styles/panel = SubResource("StyleBoxEmpty_85g3d")
 
 [node name="TextureRect" type="TextureRect" parent="Canvas" unique_id=1922768107]
 layout_mode = 0

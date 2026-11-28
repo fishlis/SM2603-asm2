@@ -15,8 +15,9 @@
 [ext_resource type="Script" uid="uid://cc16pt7pkgkxj" path="res://script/order_overlay.gd" id="9_jjlcg"]
 [ext_resource type="Texture2D" uid="uid://d3c7o11bwyo04" path="res://assets/UI/speech_bubble.png" id="10_iblsu"]
 [ext_resource type="Texture2D" uid="uid://qroex370cwst" path="res://assets/coffee_icons/orders/mocha_togo.png" id="11_ida1p"]
-[ext_resource type="Texture2D" uid="uid://d3p53518gw14c" path="res://assets/coffee_icons/orders/espresso_cup.png" id="11_u6hpf"]
 [ext_resource type="Script" uid="uid://bvyttoo46jrml" path="res://script/drop_area.gd" id="13_u6hpf"]
+[ext_resource type="Texture2D" uid="uid://cm8dehq20uvbu" path="res://assets/coffee_icons/less_ice.png" id="16_f78au"]
+[ext_resource type="Texture2D" uid="uid://cfanmef3bdpr8" path="res://assets/coffee_icons/more_ice.png" id="17_5ncdm"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_3fthk"]
 atlas = ExtResource("1_4gx57")
@@ -4061,28 +4062,21 @@ expand_mode = 5
 stretch_mode = 5
 metadata/_edit_use_anchors_ = true
 
-[node name="EspressoCup" type="Sprite2D" parent="OrderOverlay" unique_id=873987313]
-visible = false
-position = Vector2(-127.44259, -203.42233)
-scale = Vector2(0.37417665, 0.37417647)
-texture = ExtResource("11_u6hpf")
+[node name="LessIceIcon" type="TextureRect" parent="OrderOverlay" unique_id=644615887]
+offset_left = -125.73671
+offset_top = -205.24731
+offset_right = -95.92615
+offset_bottom = -175.79419
+texture = ExtResource("16_f78au")
+expand_mode = 1
 
-[node name="NinePatchRect" type="NinePatchRect" parent="OrderOverlay" unique_id=1967335753]
-visible = false
-anchors_preset = -1
-offset_left = -346.62756
-offset_top = -383.59375
-offset_right = 350.80066
-offset_bottom = 520.46484
-grow_horizontal = 2
-grow_vertical = 2
-scale = Vector2(0.205, 0.205)
-texture = ExtResource("10_iblsu")
-region_rect = Rect2(0, 0, 843.7908, 1129.2521)
-patch_margin_left = 125
-patch_margin_top = 125
-patch_margin_right = 125
-patch_margin_bottom = 270
+[node name="MoreIceIcon" type="TextureRect" parent="OrderOverlay" unique_id=292832570]
+offset_left = -125.737
+offset_top = -205.247
+offset_right = -95.92644
+offset_bottom = -175.79387
+texture = ExtResource("17_5ncdm")
+expand_mode = 1
 
 [node name="DropArea" type="Control" parent="OrderOverlay" unique_id=896745568]
 layout_mode = 3
@@ -4092,5 +4086,6 @@ offset_top = -327.68353
 offset_right = -54.128967
 offset_bottom = -127.59393
 script = ExtResource("13_u6hpf")
+metadata/_edit_lock_ = true
 
 [connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

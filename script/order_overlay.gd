@@ -1,8 +1,11 @@
 extends Node2D
 
 @onready var order_icon: TextureRect = $OrderIcon
+@onready var lessIce = $LessIceIcon
+@onready var moreIce = $MoreIceIcon
 var current_order_id: String
 var current_order_cup_type: String
+var current_order_ice := "none"
 #id, cup_type for each order
 var orders = [
 	{ "id": "espresso_cup", "cup_type": "cup", "texture": preload("res://assets/coffee_icons/orders/espresso_cup.png") },
@@ -30,7 +33,7 @@ var orders = [
 	{ "id": "oatmilk_hazelnut_latte_cup", "cup_type": "cup", "texture": preload("res://assets/coffee_icons/orders/oatmilk_hazelnut_latte_cup.png") },
 	{ "id": "oatmilk_hazelnut_latte_togo", "cup_type": "togo", "texture": preload("res://assets/coffee_icons/orders/oatmilk_hazelnut_latte_togo.png") }
 ]
-
+var iceLVL = []
 func set_order(texture: Texture2D) -> void:
 	order_icon.texture = texture
 
@@ -40,6 +43,18 @@ func _ready() -> void:
 	order_icon.texture = order.texture
 	current_order_id = order.id
 	current_order_cup_type = order.cup_type
+	
+	if current_order_cup_type == "togo":
+		current_order_ice = ["none", "Less Ice", "More Ice"].pick_random()
+		
+	$LessIceIcon.visible = false
+	$MoreIceIcon.visible = false
+
+	if current_order_ice == "Less Ice":
+		$LessIceIcon.visible = true
+	elif current_order_ice == "More Ice":
+		$MoreIceIcon.visible = true
+	
 	print("Order: " + current_order_id + " CupType: " + current_order_cup_type)
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
