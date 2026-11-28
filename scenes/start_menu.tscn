@@ -1,18 +1,8 @@
 [gd_scene format=3 uid="uid://b6m0at88jioe4"]
 
 [ext_resource type="Script" uid="uid://t270b7wfym7h" path="res://script/start_menu.gd" id="1_ouf4f"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ndybt"]
-bg_color = Color(0.07058824, 0.0627451, 0.05490196, 0.92)
-border_width_left = 4
-border_width_top = 4
-border_width_right = 4
-border_width_bottom = 4
-border_color = Color(0.8980392, 0.7607843, 0.5176471, 1)
-corner_radius_top_left = 16
-corner_radius_top_right = 16
-corner_radius_bottom_right = 16
-corner_radius_bottom_left = 16
+[ext_resource type="Texture2D" uid="uid://bwys066uw4s87" path="res://assets/Cozy-UI-Kit-NS-Studio/Cozy-UI-Kit/PNG-1x/panels/panel_cream.png" id="2_m7x51"]
+[ext_resource type="FontFile" uid="uid://563x4ehoctkd" path="res://assets/Font/Sniglet-Regular.ttf" id="3_h61rw"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ouf4f"]
 content_margin_left = 4.0
@@ -41,49 +31,53 @@ corner_detail = 5
 [node name="StartMenu" type="CanvasLayer" unique_id=1015006963]
 script = ExtResource("1_ouf4f")
 
-[node name="GameOverPanel" type="PanelContainer" parent="." unique_id=2144914265]
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -280.0
-offset_top = -140.0
-offset_right = 280.0
-offset_bottom = 140.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_ndybt")
+[node name="NinePatchRect" type="NinePatchRect" parent="." unique_id=2012369881]
+offset_left = 186.0
+offset_top = 188.0
+offset_right = 1750.0
+offset_bottom = 736.0
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_m7x51")
+patch_margin_left = 50
+patch_margin_top = 50
+patch_margin_right = 50
+patch_margin_bottom = 61
 
-[node name="VBox" type="VBoxContainer" parent="GameOverPanel" unique_id=561726112]
-layout_mode = 2
+[node name="VBox" type="VBoxContainer" parent="." unique_id=561726112]
+offset_left = 186.0
+offset_top = 201.0
+offset_right = 966.0
+offset_bottom = 442.0
 theme_override_constants/separation = 24
 alignment = 1
 
-[node name="Title" type="Label" parent="GameOverPanel/VBox" unique_id=172341073]
+[node name="Title" type="Label" parent="VBox" unique_id=172341073]
 layout_mode = 2
-theme_override_colors/font_color = Color(1, 0.96862745, 0.88235295, 1)
+theme_override_colors/font_color = Color(0.35686275, 0.22745098, 0.16078432, 1)
+theme_override_fonts/font = ExtResource("3_h61rw")
 theme_override_font_sizes/font_size = 56
 text = "  WELCOME TO ZOMBEANS!!  "
 horizontal_alignment = 1
 
-[node name="Start" type="Button" parent="GameOverPanel/VBox" unique_id=1248109107]
+[node name="Start" type="Button" parent="VBox" unique_id=1248109107]
 custom_minimum_size = Vector2(220, 54)
 layout_mode = 2
 size_flags_horizontal = 4
-theme_override_colors/font_color = Color(0.09019608, 0.08235294, 0.07450981, 1)
+theme_override_colors/font_color = Color(0.35686275, 0.22745098, 0.16078432, 1)
+theme_override_fonts/font = ExtResource("3_h61rw")
 theme_override_font_sizes/font_size = 24
 theme_override_styles/normal = SubResource("StyleBoxFlat_ouf4f")
 text = "Start Game"
 
-[node name="Tutorial" type="Button" parent="GameOverPanel/VBox" unique_id=781641432]
+[node name="Tutorial" type="Button" parent="VBox" unique_id=781641432]
 custom_minimum_size = Vector2(220, 54)
 layout_mode = 2
 size_flags_horizontal = 4
-theme_override_colors/font_color = Color(0.09019608, 0.08235294, 0.07450981, 1)
+theme_override_colors/font_color = Color(0.35686275, 0.22745098, 0.16078432, 1)
+theme_override_fonts/font = ExtResource("3_h61rw")
 theme_override_font_sizes/font_size = 24
 theme_override_styles/normal = SubResource("StyleBoxFlat_thu50")
 text = "How to Play"
 
-[connection signal="pressed" from="GameOverPanel/VBox/Start" to="." method="_on_start_pressed"]
-[connection signal="pressed" from="GameOverPanel/VBox/Tutorial" to="." method="_on_tutorial_pressed"]
+[connection signal="pressed" from="VBox/Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="VBox/Tutorial" to="." method="_on_tutorial_pressed"]

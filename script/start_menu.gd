@@ -13,6 +13,7 @@ func _process(delta: float) -> void:
 
 
 func _on_tutorial_pressed() -> void:
+	$Tutorial.show()
 	print("showTutorial")
 
 

@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://bgm16lokgevvy" path="res://script/cup_slot.gd" id="3_3rvac"]
 [ext_resource type="Texture2D" uid="uid://bnqbnqhx38msd" path="res://assets/UI/Asset 1.png" id="3_pd0h4"]
 [ext_resource type="Texture2D" uid="uid://ck2iamaci1fjx" path="res://assets/coffee_icons/cup.png" id="4_aprco"]
+[ext_resource type="FontFile" uid="uid://563x4ehoctkd" path="res://assets/Font/Sniglet-Regular.ttf" id="4_egpvh"]
 [ext_resource type="Texture2D" uid="uid://7ikn5rv2wfx4" path="res://assets/coffee_icons/coffee_togo.png" id="5_aprco"]
 [ext_resource type="PackedScene" path="res://scenes/animated_ingredient_text.tscn" id="6_anim"]
 
@@ -69,6 +70,7 @@ offset_left = 89.55231
 offset_top = 397.0149
 offset_right = 164.11946
 offset_bottom = 431.04474
+theme_override_fonts/font = ExtResource("4_egpvh")
 text = "Submit"
 
 [node name="ClearButton" type="Button" parent="." unique_id=95249433]
@@ -77,6 +79,7 @@ offset_left = 1.4925461
 offset_top = 397.0149
 offset_right = 75.11944
 offset_bottom = 432.5373
+theme_override_fonts/font = ExtResource("4_egpvh")
 text = "Clear"
 
 [node name="CupSlot" type="Panel" parent="." unique_id=608301026]
@@ -105,6 +108,7 @@ layout_mode = 0
 offset_top = -11.940308
 offset_right = 86.56716
 offset_bottom = 23.0
+theme_override_fonts/font = ExtResource("4_egpvh")
 
 [node name="AnimatedText" parent="CupSlot" unique_id=1662999746 instance=ExtResource("6_anim")]
 z_index = 5
@@ -141,6 +145,7 @@ layout_mode = 0
 offset_top = -11.940308
 offset_right = 86.56716
 offset_bottom = 23.0
+theme_override_fonts/font = ExtResource("4_egpvh")
 
 [node name="AnimatedText" parent="TogoSlot" unique_id=490930430 instance=ExtResource("6_anim")]
 z_index = 5

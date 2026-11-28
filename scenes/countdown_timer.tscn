@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://b5f0jfx2l641b"]
 
 [ext_resource type="Script" uid="uid://xvy7f6c38pte" path="res://script/countdown_timer.gd" id="1_r0a3g"]
+[ext_resource type="FontFile" uid="uid://563x4ehoctkd" path="res://assets/Font/Sniglet-Regular.ttf" id="2_5r2fa"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_timer_bg"]
 bg_color = Color(0.078431375, 0.07058824, 0.0627451, 0.85)
@@ -47,6 +48,7 @@ layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.96862745, 0.88235295, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 0.78431374)
 theme_override_constants/outline_size = 6
+theme_override_fonts/font = ExtResource("2_5r2fa")
 theme_override_font_sizes/font_size = 40
 text = "03:00"
 horizontal_alignment = 1
@@ -80,6 +82,7 @@ alignment = 1
 [node name="Title" type="Label" parent="GameOverLayer/GameOverPanel/VBox" unique_id=166135915]
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.96862745, 0.88235295, 1)
+theme_override_fonts/font = ExtResource("2_5r2fa")
 theme_override_font_sizes/font_size = 56
 text = "GAME OVER"
 horizontal_alignment = 1
@@ -87,6 +90,7 @@ horizontal_alignment = 1
 [node name="Subtitle" type="Label" parent="GameOverLayer/GameOverPanel/VBox" unique_id=443596266]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.8980392, 0.7607843, 0.5176471, 1)
+theme_override_fonts/font = ExtResource("2_5r2fa")
 theme_override_font_sizes/font_size = 26
 text = "Time's up!  00:00"
 horizontal_alignment = 1
@@ -101,5 +105,6 @@ horizontal_alignment = 1
 custom_minimum_size = Vector2(220, 54)
 layout_mode = 2
 size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_5r2fa")
 theme_override_font_sizes/font_size = 24
 text = "Play Again"
