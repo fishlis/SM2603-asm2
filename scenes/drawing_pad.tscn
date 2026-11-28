@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://7ikn5rv2wfx4" path="res://assets/coffee_icons/coffee_togo.png" id="5_aprco"]
 [ext_resource type="PackedScene" path="res://scenes/animated_ingredient_text.tscn" id="6_anim"]
 
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_85g3d"]
 
 [node name="DrawingPad" type="Control" unique_id=1888209856]
 custom_minimum_size = Vector2(400, 400)
