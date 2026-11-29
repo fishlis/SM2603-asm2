@@ -3,16 +3,16 @@ extends Control
 signal ingredient_added(category: String, item_name: String, item_color: Color, item_icon: Texture2D)
 
 const ITEM_DATA = {
-	"C": {"category": "coffee", "name": "Coffee", "color": Color("8b5a2b"),"icon": preload("res://assets/coffee_icons/orders/espresso_cup.png")},
-	"W": {"category": "water",  "name": "Water", "color": Color("7ec8e3"),"icon": preload("res://assets/coffee_icons/orders/americano_cup.png")},
-	"M": {"category": "water",  "name": "Milk",   "color": Color("f5f5f5"),"icon": preload("res://assets/coffee_icons/orders/caramel_latte_cup.png")},
-	"V": {"category": "syrup",  "name": "Vanilla Syrup",  "color": Color("f3e5ab"),"icon": preload("res://assets/coffee_icons/orders/vanilla_latte_cup.png")},
-	"K": {"category": "syrup",  "name": "Caramel Syrup", "color": Color("ffa500"), "icon": preload("res://assets/coffee_icons/orders/caramel_latte_cup.png")},
-	"H": {"category": "syrup",  "name": "Hazelnut Syrup","color": Color("c19a6b"), "icon": preload("res://assets/coffee_icons/orders/hazelnut_latte_cup.png")},
-	"X": {"category": "syrup",  "name": "Chocolate",     "color": Color("6f4e37"), "icon": preload("res://assets/coffee_icons/orders/mocha_cup.png")},
+	"C": {"category": "coffee", "name": "Coffee", "color": Color("8b5a2b"),"icon": preload("res://assets/item_block/Coffee.png")},
+	"W": {"category": "water",  "name": "Water", "color": Color("7ec8e3"),"icon": preload("res://assets/item_block/Water.png")},
+	"M": {"category": "water",  "name": "Milk",   "color": Color("f5f5f5"),"icon": preload("res://assets/item_block/Milk.png")},
+	"V": {"category": "syrup",  "name": "Vanilla Syrup",  "color": Color("f3e5ab"),"icon": preload("res://assets/item_block/Vanilla.png")},
+	"K": {"category": "syrup",  "name": "Caramel Syrup", "color": Color("ffa500"), "icon": preload("res://assets/item_block/Caramel.png")},
+	"H": {"category": "syrup",  "name": "Hazelnut Syrup","color": Color("c19a6b"), "icon": preload("res://assets/item_block/Hazelnut.png")},
+	"X": {"category": "syrup",  "name": "Chocolate",     "color": Color("6f4e37"), "icon": preload("res://assets/item_block/Chocolate.png")},
 	"i": {"category": "ice",    "name": "Less Ice",   "color": Color("bfefff"), "icon": preload("res://assets/coffee_icons/less_ice.png")},
 	"I": {"category": "ice",    "name": "More Ice",   "color": Color("bfefff"), "icon": preload("res://assets/coffee_icons/more_ice.png")},
-	"OM":{"category": "water",	"name": "Oat Milk",	"color": Color("e6ccb2"),"icon": preload("res://assets/coffee_icons/orders/oatmilk_latte_cup.png")}
+	"OM":{"category": "water",	"name": "Oat Milk",	"color": Color("e6ccb2"),"icon": preload("res://assets/item_block/OatMilk.png")}
 }
 
 @export var component_scene: PackedScene

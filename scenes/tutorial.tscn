@@ -8,9 +8,13 @@
 [ext_resource type="Texture2D" uid="uid://dtoenb0j7iq3q" path="res://assets/Cozy-UI-Kit-NS-Studio/Cozy-UI-Kit/PNG-2x/controls/close_button.png" id="3_tbcdj"]
 [ext_resource type="Texture2D" uid="uid://qroex370cwst" path="res://assets/coffee_icons/orders/mocha_togo.png" id="4_gbqnl"]
 [ext_resource type="Texture2D" uid="uid://ci043xlgdn7ok" path="res://assets/UI/drawing.png" id="4_nlqja"]
+[ext_resource type="Texture2D" uid="uid://cuonh3u5jxodw" path="res://tutorial_screenshot/spawn_ingredient.png" id="8_wr8iv"]
+[ext_resource type="Texture2D" uid="uid://dbqvygt43848j" path="res://tutorial_screenshot/create_drink.png" id="9_e13mp"]
 [ext_resource type="FontFile" uid="uid://563x4ehoctkd" path="res://assets/Font/Sniglet-Regular.ttf" id="9_nlqja"]
 [ext_resource type="Texture2D" uid="uid://ctdb4orofbqp6" path="res://assets/Cozy-UI-Kit-NS-Studio/Cozy-UI-Kit/PNG-2x/buttons/button_square_grey_normal.png" id="10_ej4tf"]
+[ext_resource type="Texture2D" uid="uid://bco1y7owf5ecx" path="res://tutorial_screenshot/drag_coffee.png" id="10_vrdqu"]
 [ext_resource type="Texture2D" uid="uid://bakdnorcl76jp" path="res://assets/Cozy-UI-Kit-NS-Studio/Cozy-UI-Kit/PNG-2x/icons/arrow_right.png" id="11_0hilk"]
+[ext_resource type="Texture2D" uid="uid://coltg8wmal8u3" path="res://assets/zombies/boy1.png" id="11_cmspm"]
 [ext_resource type="Texture2D" uid="uid://d3mp7ajbfokeb" path="res://assets/Cozy-UI-Kit-NS-Studio/Cozy-UI-Kit/PNG-2x/icons/arrow_left.png" id="12_ej4tf"]
 [ext_resource type="FontFile" uid="uid://clbkw668trarn" path="res://assets/Font/HachiMaruPop-Regular.ttf" id="12_wr8iv"]
 
@@ -140,6 +144,40 @@ scale = Vector2(0.31, 0.31)
 mouse_filter = 2
 texture = ExtResource("4_gbqnl")
 expand_mode = 1
+
+[node name="NotePad4" type="TextureRect" parent="Container/Page1" unique_id=247989131]
+layout_mode = 0
+offset_left = 141.99998
+offset_top = 291.0
+offset_right = 406.0
+offset_bottom = 1163.0
+scale = Vector2(0.13, 0.13)
+texture = ExtResource("8_wr8iv")
+
+[node name="NotePad5" type="TextureRect" parent="Container/Page1" unique_id=1970109152]
+layout_mode = 0
+offset_left = 347.0
+offset_top = 286.0
+offset_right = 1147.0
+offset_bottom = 1020.0
+scale = Vector2(0.16, 0.16)
+texture = ExtResource("9_e13mp")
+
+[node name="NotePad6" type="TextureRect" parent="Container/Page1" unique_id=194133005]
+layout_mode = 0
+offset_left = 574.00006
+offset_top = 291.00003
+offset_right = 1069.0004
+offset_bottom = 686.0002
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("10_vrdqu")
+
+[node name="Sprite2D" type="Sprite2D" parent="Container/Page1/NotePad6" unique_id=585114025]
+position = Vector2(660.00037, 325.00012)
+scale = Vector2(1.3606054, 1.5240736)
+texture = ExtResource("11_cmspm")
+region_enabled = true
+region_rect = Rect2(615, 1562.2, 294, 317)
 
 [node name="Title" type="Label" parent="Container/Page1" unique_id=894341591]
 layout_mode = 0
